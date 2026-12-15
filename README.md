@@ -122,11 +122,3 @@ Plans dinner from what's already at home plus the smallest Swiggy / Instamart ad
 | **Quality & ops** | ![Sentry](https://img.shields.io/badge/Sentry-111827?style=flat-square&logo=sentry&logoColor=362D59) ![k6](https://img.shields.io/badge/k6-111827?style=flat-square&logo=k6&logoColor=7D64FF) ![Playwright](https://img.shields.io/badge/Playwright-111827?style=flat-square&logo=playwright&logoColor=2EAD33) ![Zod](https://img.shields.io/badge/Zod-111827?style=flat-square&logo=zod&logoColor=3E67B1) |
 
 ---
-
-### 📚 Learner mindset
-
-I treat every maintainer review as a free lesson and every launch as an experiment.
-Solving [LeetCode daily](https://github.com/rish106-hub/Leetcode), learning
-[Java](https://github.com/rish106-hub/Java_Learning) and
-[Django](https://github.com/rish106-hub/DjangoTutorial) in public, and currently shipping
-rendering-performance work to Music Blocks.
