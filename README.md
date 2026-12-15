@@ -14,8 +14,8 @@
 [![VS Code Marketplace](https://img.shields.io/badge/VS%20Code%20Marketplace-111827?style=flat-square&logo=visualstudiocode&logoColor=007ACC)](https://marketplace.visualstudio.com/items?itemName=rish106-hub.git-rescue)
 <br/>
 **Build in public** &nbsp;
-[![X](https://img.shields.io/badge/X-111827?style=flat-square&logo=x&logoColor=white)](https://x.com/X_HANDLE)
-[![Instagram](https://img.shields.io/badge/Instagram-111827?style=flat-square&logo=instagram&logoColor=E4405F)](https://www.instagram.com/IG_HANDLE)
+[![X](https://img.shields.io/badge/X-111827?style=flat-square&logo=x&logoColor=white)](https://x.com/RishavAtKnowvia)
+[![Instagram](https://img.shields.io/badge/Instagram-111827?style=flat-square&logo=instagram&logoColor=E4405F)](https://www.instagram.com/itisrishii/)
 [![Medium](https://img.shields.io/badge/Medium-111827?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@rishavdewan10)
 
 </div>
