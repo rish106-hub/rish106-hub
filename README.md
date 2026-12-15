@@ -2,88 +2,131 @@
 
 <img src="./assets/readme-banner.svg" alt="Rishav Dewan - product-focused builder" width="100%" />
 
+**Product builder · based out of New Delhi, India 🇮🇳**
+
+**Work** &nbsp;
 [![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=vercel&logoColor=white)](https://portfolio-rho-six-65.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-111827?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/rishav-dewan/)
-[![Product Hunt](https://img.shields.io/badge/Product%20Hunt-111827?style=flat-square&logo=producthunt&logoColor=DA552F)](https://www.producthunt.com/@rishav_dewan)
-[![Medium](https://img.shields.io/badge/Medium-111827?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@rishavdewan10)
 [![Email](https://img.shields.io/badge/Email-111827?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:rishavdewan10@gmail.com)
+<br/>
+**Launches** &nbsp;
+[![Product Hunt](https://img.shields.io/badge/Product%20Hunt-111827?style=flat-square&logo=producthunt&logoColor=DA552F)](https://www.producthunt.com/@rishav_dewan)
+[![VS Code Marketplace](https://img.shields.io/badge/VS%20Code%20Marketplace-111827?style=flat-square&logo=visualstudiocode&logoColor=007ACC)](https://marketplace.visualstudio.com/items?itemName=rish106-hub.git-rescue)
+<br/>
+**Build in public** &nbsp;
+[![X](https://img.shields.io/badge/X-111827?style=flat-square&logo=x&logoColor=white)](https://x.com/X_HANDLE)
+[![Instagram](https://img.shields.io/badge/Instagram-111827?style=flat-square&logo=instagram&logoColor=E4405F)](https://www.instagram.com/IG_HANDLE)
+[![Medium](https://img.shields.io/badge/Medium-111827?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@rishavdewan10)
 
 </div>
 
-### Hey, I'm Rishav 👋
+I find high-friction workflows Indians put up with (health insurance, taxes, dinner, Git),
+validate the problem with real users, ship the smallest product that moves the metric, then
+iterate in public. Currently building **Knowvia**, backed by **Lightspeed India**.
 
-Indie builder from New Delhi. I pick one painful, very Indian workflow (insurance, taxes,
-counselling, dinner), ship the smallest version that works, then harden it in public.
-Currently building **[Knowvia](https://knowvia-six.vercel.app)**, a health-insurance copilot
-that reads your actual policy and answers in plain words.
-
-**How I work:** learn in public, ship small, read the code that owns the bug before touching
-it, and let maintainers' reviews teach me more than tutorials do.
+- 🎓 B.Tech CS & AI, Rishihood University (2024–28)
+- 💼 AI Product Intern, **Scale AI** · SDE Intern, **Newton School** · Full Stack Product Intern, **Enzo Lab**
+- 🏆 Swiggy Builders' Club top 2.5% · ET Gen AI Hackathon semi-finalist · AI Harness Hackathon 4th of 150+
+- 🧭 President, **Arthakram** product & consulting club: 50+ members, INR 5L+ raised in sponsorships
 
 ---
 
-### 🛠 Products I've shipped
+### 🚀 Products
 
-| Product | What it does | Stack |
-|---|---|---|
-| **[Knowvia](https://knowvia-six.vercel.app)** · [backend](https://github.com/rish106-hub/CoverSaath) · [app](https://github.com/rish106-hub/CoverSaath-Frontend) | Multi-agent insurance resolver: parses policy PDFs, answers coverage questions with cited clauses. **Building now.** | TS · Next.js · Node · Postgres · AWS |
-| **[ARTH](https://github.com/rish106-hub/ARTH)** | Tax-gap intelligence app for salaried Indians, with an encrypted document vault. *"Not a rupee less. Not a rupee more."* | Flutter · Dart · Postgres |
-| **[Git Rescue](https://github.com/rish106-hub/gitdoc)** | Plain-English Git recovery, live on the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=rish106-hub.git-rescue). | TypeScript · VS Code API |
-| **[EatRight](https://github.com/rish106-hub/EatRight)** | MCP dinner assistant: cooks from what's at home, adds the smallest Swiggy/Instamart add-on. | TS · MCP · Node |
-| **[Leadline](https://github.com/rish106-hub/Leadline)** | WhatsApp lead capture straight into Google Sheets for small sellers. | JavaScript |
-| **[Lovlet](https://github.com/rish106-hub/Lovlet)** | Widget-first couples app: a selfie + note on your partner's home screen. | Swift · WidgetKit |
+<table>
+<tr>
+<td width="80" align="center"><img src="./assets/logos/knowvia.svg" width="56" alt="Knowvia logo" /></td>
+<td>
+<b><a href="https://knowvia-six.vercel.app">Knowvia</a></b> · health-insurance evidence system<br/>
+Users ask what their policy covers and get answers tied to the clause. <b>30 policies</b> checked across <b>50 user conversations</b>; backed by Lightspeed India.<br/>
+<a href="https://knowvia-six.vercel.app">Website</a> · <a href="https://knowviafrontend.vercel.app">App</a> · <a href="https://github.com/rish106-hub/CoverSaath">Backend</a> · <a href="https://github.com/rish106-hub/CoverSaath-Frontend">Frontend</a>
+</td>
+</tr>
+<tr>
+<td align="center"><img src="./assets/logos/arth.svg" width="56" alt="ARTH logo" /></td>
+<td>
+<b><a href="https://arth-website.vercel.app">ARTH</a></b> · tax-gap intelligence for salaried Indians<br/>
+Paycheck evidence, spend tracking and old-vs-new regime comparison, privacy-first. Running an alpha with <b>20 users</b>.<br/>
+<a href="https://arth-website.vercel.app">Website</a> · <a href="https://github.com/rish106-hub/ARTH">GitHub</a>
+</td>
+</tr>
+<tr>
+<td align="center"><img src="./assets/logos/gitrescue.svg" width="56" alt="GitRescue logo" /></td>
+<td>
+<b><a href="https://marketplace.visualstudio.com/items?itemName=rish106-hub.git-rescue">GitRescue</a></b> · Git without the panic<br/>
+VS Code / Cursor extension that detects <b>10 Git failure states</b> and walks users to recovery in plain English, with guardrails on destructive actions.<br/>
+<a href="https://marketplace.visualstudio.com/items?itemName=rish106-hub.git-rescue">Marketplace</a> · <a href="https://github.com/rish106-hub/gitdoc">GitHub</a>
+</td>
+</tr>
+<tr>
+<td align="center">🍽️</td>
+<td>
+<b><a href="https://github.com/rish106-hub/EatRight">EatRight</a></b> · dinner-completion assistant<br/>
+Plans dinner from what's already at home plus the smallest Swiggy / Instamart add-on. <b>Shortlisted for Swiggy Builders' Club (top 2.5%)</b>.<br/>
+<a href="https://github.com/rish106-hub/EatRight">GitHub</a>
+</td>
+</tr>
+</table>
+
+---
+
+### 🌍 Open source: 25 merged PRs across 6 orgs
+
+| Org · Repo | What shipped | User impact | PR → commit |
+|---|---|---|---|
+| <img src="https://github.com/sugarlabs.png?size=40" width="18" /> [**Sugar Labs**](https://github.com/sugarlabs) · [musicblocks](https://github.com/sugarlabs/musicblocks) | 18 fixes: memory leaks, touch support, math edge cases, lint debt | Steadier app for students learning music through code | see below ⬇️ |
+| <img src="https://github.com/microsoft.png?size=40" width="18" /> [**Microsoft**](https://github.com/microsoft) · [winget-pkgs](https://github.com/microsoft/winget-pkgs) | 2 new packages, 1 version update | One-command install on Windows | [#414758](https://github.com/microsoft/winget-pkgs/pull/414758) → [`be675bd`](https://github.com/microsoft/winget-pkgs/commit/be675bd) · [#414757](https://github.com/microsoft/winget-pkgs/pull/414757) → [`d449bf4`](https://github.com/microsoft/winget-pkgs/commit/d449bf4) · [#414107](https://github.com/microsoft/winget-pkgs/pull/414107) → [`a07439e`](https://github.com/microsoft/winget-pkgs/commit/a07439e) |
+| <img src="https://github.com/apache.png?size=40" width="18" /> [**Apache**](https://github.com/apache) · [superset](https://github.com/apache/superset) | Chart tile borders follow the theme's `colorBorder` token | Dashboards look consistent in dark and custom themes | [#41731](https://github.com/apache/superset/pull/41731) → [`a687e87`](https://github.com/apache/superset/commit/a687e87) |
+| <img src="https://github.com/twentyhq.png?size=40" width="18" /> [**Twenty**](https://github.com/twentyhq) · [twenty](https://github.com/twentyhq/twenty) | Mail folders and subfolders can be picked independently | CRM users sync only the mail they want | [#21853](https://github.com/twentyhq/twenty/pull/21853) → [`1cdede8`](https://github.com/twentyhq/twenty/commit/1cdede8) |
+| <img src="https://github.com/plaid.png?size=40" width="18" /> [**Plaid**](https://github.com/plaid) · [react-plaid-link](https://github.com/plaid/react-plaid-link) | Corrected `PlaidAccount` types (nullable fields, `class_type`) | Accurate types for fintech apps integrating Plaid Link | [#400](https://github.com/plaid/react-plaid-link/pull/400) → [`7e6b911`](https://github.com/plaid/react-plaid-link/commit/7e6b911) |
+| <img src="https://github.com/joomla.png?size=40" width="18" /> [**Joomla**](https://github.com/joomla) · [joomla-cms](https://github.com/joomla/joomla-cms) | "Read more" shows when article intros are truncated | Readers can reach the full article | [#47966](https://github.com/joomla/joomla-cms/pull/47966) → [`e7b266f`](https://github.com/joomla/joomla-cms/commit/e7b266f) |
 
 <details>
-<summary><b>More experiments</b> (agents, data, hackathons)</summary>
+<summary><b>Sugar Labs · Music Blocks: all 18 merged PRs</b></summary>
 
-- **[CostSense](https://github.com/rish106-hub/CostSense)**: 9-agent pipeline that flags enterprise spend anomalies by financial impact
-- **[SafarSet](https://github.com/rish106-hub/SafarSet)**: autonomous family-travel recovery that rebooks during disruptions
-- **[NEET Counselling](https://neet-counselling-eight.vercel.app)**: next-step guidance for 22 lakh+ NEET aspirants
-- **[DebitMap](https://github.com/rish106-hub/debitmap)**: explainable 30-day recurring-debit forecasts from Indian bank SMS
-- **[Raaz](https://github.com/rish106-hub/Raaz)**: anonymous, prompt-led 20-minute conversations for Gen Z
-- **[Chat Context Bridge](https://github.com/rish106-hub/chat-context-bridge)**: Chrome extension that carries context across ChatGPT, Claude and Gemini
-- **[Swiggy Builders Club](https://github.com/rish106-hub/Swiggy-Builders-Club)**: Food + Instamart + Dineout agents planning a whole occasion
-- **[Blinkit](https://github.com/rish106-hub/Blinkit-analysis)** / **[Uber](https://github.com/rish106-hub/Uber-dashboard)**: Tableau BI dashboards
+| PR → commit | Change |
+|---|---|
+| [#7778](https://github.com/sugarlabs/musicblocks/pull/7778) → [`c13bb3a`](https://github.com/sugarlabs/musicblocks/commit/c13bb3a) | Floating widget windows drag on touch screens |
+| [#7760](https://github.com/sugarlabs/musicblocks/pull/7760) → [`d9fc2a4`](https://github.com/sugarlabs/musicblocks/commit/d9fc2a4) | Mod block reports divide-by-zero instead of NaN |
+| [#7752](https://github.com/sugarlabs/musicblocks/pull/7752) → [`0d28c05`](https://github.com/sugarlabs/musicblocks/commit/0d28c05) | Color sensor reads hex theme backgrounds |
+| [#7750](https://github.com/sugarlabs/musicblocks/pull/7750) → [`cc0319d`](https://github.com/sugarlabs/musicblocks/commit/cc0319d) | Plugin setup cleans up its script tags |
+| [#7749](https://github.com/sugarlabs/musicblocks/pull/7749) → [`38abf23`](https://github.com/sugarlabs/musicblocks/commit/38abf23) | HTML-imported projects strip every newline |
+| [#7741](https://github.com/sugarlabs/musicblocks/pull/7741) → [`cb9f65e`](https://github.com/sugarlabs/musicblocks/commit/cb9f65e) | Removed undeclared event reference on load |
+| [#7740](https://github.com/sugarlabs/musicblocks/pull/7740) → [`eb99bea`](https://github.com/sugarlabs/musicblocks/commit/eb99bea) | Fixed Oscilloscope canvas memory leak |
+| [#7721](https://github.com/sugarlabs/musicblocks/pull/7721) → [`e3a96cd`](https://github.com/sugarlabs/musicblocks/commit/e3a96cd) | PhraseMaker export survives a blocked popup |
+| [#7583](https://github.com/sugarlabs/musicblocks/pull/7583) → [`ffcabfa`](https://github.com/sugarlabs/musicblocks/commit/ffcabfa) | Cleared 147 `eqeqeq` warnings in `blocks.js` |
+| [#7554](https://github.com/sugarlabs/musicblocks/pull/7554) → [`eb571a6`](https://github.com/sugarlabs/musicblocks/commit/eb571a6) | Zero denominator in `rationalSum` is reported |
+| [#7540](https://github.com/sugarlabs/musicblocks/pull/7540) → [`fa6945b`](https://github.com/sugarlabs/musicblocks/commit/fa6945b) | One shared `isSafeUrl` instead of a duplicate |
+| [#7539](https://github.com/sugarlabs/musicblocks/pull/7539) → [`2660a61`](https://github.com/sugarlabs/musicblocks/commit/2660a61) | `retryWithBackoff` awaits async checks |
+| [#7538](https://github.com/sugarlabs/musicblocks/pull/7538) → [`59fb161`](https://github.com/sugarlabs/musicblocks/commit/59fb161) | Trash view handles blocks without artwork |
+| [#7534](https://github.com/sugarlabs/musicblocks/pull/7534) → [`27ee5dc`](https://github.com/sugarlabs/musicblocks/commit/27ee5dc) | Pitch Staircase rejects zero/negative ratios |
+| [#7533](https://github.com/sugarlabs/musicblocks/pull/7533) → [`c85a11f`](https://github.com/sugarlabs/musicblocks/commit/c85a11f) | Neighbor ornament avoids Infinity |
+| [#7532](https://github.com/sugarlabs/musicblocks/pull/7532) → [`98af5cb`](https://github.com/sugarlabs/musicblocks/commit/98af5cb) | Phaser defaults aligned in Timbre widget |
+| [#7531](https://github.com/sugarlabs/musicblocks/pull/7531) → [`ef425b7`](https://github.com/sugarlabs/musicblocks/commit/ef425b7) | Theme-color meta tag set safely |
+| [#7529](https://github.com/sugarlabs/musicblocks/pull/7529) → [`bca8403`](https://github.com/sugarlabs/musicblocks/commit/bca8403) | Strict equality in SugarAnimation loop |
 
 </details>
 
 ---
 
-### 🌍 Open source: 25+ merged PRs
+### 🧰 Stack
 
-| Project | What I did | Impact |
-|---|---|---|
-| **[Sugar Labs · Music Blocks](https://github.com/sugarlabs/musicblocks/pulls?q=is%3Apr+author%3Arish106-hub)** | 18 merged PRs: memory leaks, touch support, math edge cases, lint debt. Now doing rendering perf. | Fixed an oscilloscope canvas leak ([#7740](https://github.com/sugarlabs/musicblocks/pull/7740)), made floating widgets draggable on touch screens ([#7778](https://github.com/sugarlabs/musicblocks/pull/7778)), cleared 147 `eqeqeq` warnings in `blocks.js` ([#7583](https://github.com/sugarlabs/musicblocks/pull/7583)). Used by kids in classrooms worldwide. |
-| **[Apache Superset](https://github.com/apache/superset/pull/41731)** | Chart tile borders now use the theme `colorBorder` token. | Dark and custom themes render dashboards consistently. |
-| **[Twenty CRM](https://github.com/twentyhq/twenty/pull/21853)** | Email settings: folders and subfolders can be selected independently. | Users sync exactly the mail they want. |
-| **[Plaid · react-plaid-link](https://github.com/plaid/react-plaid-link/pull/400)** | Fixed `PlaidAccount` types (nullable `mask`, `verification_status`, added `class_type`). | Correct types for every fintech using Plaid Link in React. |
-| **[Joomla CMS](https://github.com/joomla/joomla-cms/pull/47966)** | "Read more" now shows when `mod_articles` truncates intro text. | Merged into the 5.4 branch. |
-| **[Microsoft · winget-pkgs](https://github.com/microsoft/winget-pkgs/pulls?q=is%3Apr+author%3Arish106-hub+is%3Amerged)** | Added and updated 3 packages. | Installable via `winget install`. |
-
-In review: Rocket.Chat (livechat dates, video-call ring for group DMs, search index), Music Blocks perf.
+| Area | Tools |
+|---|---|
+| **Languages** | ![Python](https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=3776AB) ![TypeScript](https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript&logoColor=3178C6) ![JavaScript](https://img.shields.io/badge/JavaScript-111827?style=flat-square&logo=javascript&logoColor=F7DF1E) ![Java](https://img.shields.io/badge/Java-111827?style=flat-square&logo=openjdk&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-111827?style=flat-square&logo=dart&logoColor=0175C2) ![SQL](https://img.shields.io/badge/SQL-111827?style=flat-square&logo=postgresql&logoColor=white) |
+| **Frontend & mobile** | ![React](https://img.shields.io/badge/React-111827?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-111827?style=flat-square&logo=nextdotjs&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-111827?style=flat-square&logo=flutter&logoColor=02569B) |
+| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-111827?style=flat-square&logo=nodedotjs&logoColor=5FA04E) ![FastAPI](https://img.shields.io/badge/FastAPI-111827?style=flat-square&logo=fastapi&logoColor=009688) ![Fastify](https://img.shields.io/badge/Fastify-111827?style=flat-square&logo=fastify&logoColor=white) ![Express](https://img.shields.io/badge/Express-111827?style=flat-square&logo=express&logoColor=white) ![Kafka](https://img.shields.io/badge/Kafka-111827?style=flat-square&logo=apachekafka&logoColor=white) |
+| **Data** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111827?style=flat-square&logo=postgresql&logoColor=4169E1) ![pgvector](https://img.shields.io/badge/pgvector-111827?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-111827?style=flat-square&logo=mongodb&logoColor=47A248) ![pandas](https://img.shields.io/badge/pandas-111827?style=flat-square&logo=pandas&logoColor=white) ![Tableau](https://img.shields.io/badge/Tableau-111827?style=flat-square&logo=tableau&logoColor=E97627) |
+| **AI & agents** | ![LangChain](https://img.shields.io/badge/LangChain-111827?style=flat-square&logo=langchain&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-111827?style=flat-square) ![MCP](https://img.shields.io/badge/MCP-111827?style=flat-square&logo=anthropic&logoColor=D4A27F) ![Gemini](https://img.shields.io/badge/Gemini-111827?style=flat-square&logo=googlegemini&logoColor=8E75B2) ![scikit-learn](https://img.shields.io/badge/scikit--learn-111827?style=flat-square&logo=scikitlearn&logoColor=F7931E) |
+| **Cloud & DevOps** | ![AWS](https://img.shields.io/badge/AWS-111827?style=flat-square&logo=amazonwebservices&logoColor=FF9900) ![GCP](https://img.shields.io/badge/GCP-111827?style=flat-square&logo=googlecloud&logoColor=4285F4) ![Azure](https://img.shields.io/badge/Azure-111827?style=flat-square&logo=microsoftazure&logoColor=0078D4) ![Docker](https://img.shields.io/badge/Docker-111827?style=flat-square&logo=docker&logoColor=2496ED) ![Kubernetes](https://img.shields.io/badge/Kubernetes-111827?style=flat-square&logo=kubernetes&logoColor=326CE5) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-111827?style=flat-square&logo=githubactions&logoColor=2088FF) |
+| **Quality & ops** | ![Sentry](https://img.shields.io/badge/Sentry-111827?style=flat-square&logo=sentry&logoColor=362D59) ![k6](https://img.shields.io/badge/k6-111827?style=flat-square&logo=k6&logoColor=7D64FF) ![Playwright](https://img.shields.io/badge/Playwright-111827?style=flat-square&logo=playwright&logoColor=2EAD33) ![Zod](https://img.shields.io/badge/Zod-111827?style=flat-square&logo=zod&logoColor=3E67B1) |
 
 ---
 
-### 🧰 Stack
+### 📚 Learner mindset
 
-![TypeScript](https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript&logoColor=3178C6)
-![Next.js](https://img.shields.io/badge/Next.js-111827?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-111827?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-111827?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
-![Python](https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=3776AB)
-![FastAPI](https://img.shields.io/badge/FastAPI-111827?style=flat-square&logo=fastapi&logoColor=009688)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111827?style=flat-square&logo=postgresql&logoColor=4169E1)
-![Flutter](https://img.shields.io/badge/Flutter-111827?style=flat-square&logo=flutter&logoColor=02569B)
-![Swift](https://img.shields.io/badge/Swift-111827?style=flat-square&logo=swift&logoColor=F05138)
-![Kotlin](https://img.shields.io/badge/Kotlin-111827?style=flat-square&logo=kotlin&logoColor=7F52FF)
-![AWS](https://img.shields.io/badge/AWS-111827?style=flat-square&logo=amazonwebservices&logoColor=FF9900)
-![Vercel](https://img.shields.io/badge/Vercel-111827?style=flat-square&logo=vercel&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP%20%2F%20Agents-111827?style=flat-square&logo=anthropic&logoColor=D4A27F)
-![Playwright](https://img.shields.io/badge/Playwright-111827?style=flat-square&logo=playwright&logoColor=2EAD33)
-
-### 📚 Always learning
-
-Solving [LeetCode daily](https://github.com/rish106-hub/Leetcode) · learning
+I treat every maintainer review as a free lesson and every launch as an experiment.
+Solving [LeetCode daily](https://github.com/rish106-hub/Leetcode), learning
 [Java](https://github.com/rish106-hub/Java_Learning) and
-[Django](https://github.com/rish106-hub/DjangoTutorial) in public · reading big codebases one
-merged PR at a time.
+[Django](https://github.com/rish106-hub/DjangoTutorial) in public, and currently shipping
+rendering-performance work to Music Blocks.

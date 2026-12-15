@@ -1,0 +1,10 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">GitRescue icon</title>
+  <desc id="desc">A git-orange rounded square with a clean white rescue shield and git branch graph.</desc>
+  <rect width="128" height="128" rx="28" fill="#F05033"/>
+  <path d="M64 23L96 37V65C96 84.5 83.5 98.5 64 110C44.5 98.5 32 84.5 32 65V37L64 23Z" fill="#FFFFFF"/>
+  <path d="M52 45V83M52 64L78 50" stroke="#F05033" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="52" cy="45" r="7.5" fill="#F05033"/>
+  <circle cx="52" cy="83" r="7.5" fill="#F05033"/>
+  <circle cx="78" cy="50" r="7.5" fill="#F05033"/>
+</svg>
