@@ -25,9 +25,9 @@ validate the problem with real users, ship the smallest product that moves the m
 iterate in public. Currently building **Knowvia**, backed by **Lightspeed India**.
 
 - 🎓 B.Tech CS & AI, Rishihood University (2024–28)
-- 💼 Ex-SDE Intern, **@Newton School** · Full Stack Product Intern, **Enzo Lab**
-- 🏆 @Swiggy Builders' Club top 2.5% · ET Gen AI Hackathon semi-finalist · AI Harness Hackathon 4th of 150+
-- 🧭 President, **@Arthakram** product & consulting club: 50+ members, INR 5L+ raised in sponsorships
+- 💼 Ex-SDE Intern, **Newton School** · Full Stack Product Intern, **Enzo Lab**
+- 🏆 Swiggy Builders' Club (India's top 2.5%) · ET Gen AI Hackathon semi-finalist 
+- 🧭 President, **Arthakram** product & consulting club: 50+ members
 
 ---
 
